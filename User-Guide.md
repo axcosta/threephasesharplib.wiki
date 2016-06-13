@@ -1,6 +1,6 @@
 ## User Guide
 
-The library should be installed following the Installation Guide. Minimum requirements for that are Microsoft Windows 2000 operating system (or later versions) and Microsoft Visual Studio .NET (version 1.0), with .NET Framework.
+The library should be installed following the [Installation Guide] (installation-guide). Minimum requirements for that are Microsoft Windows 2000 operating system (or later versions) and Microsoft Visual Studio .NET (version 1.0), with .NET Framework.
 
 The library is a Dynamic Link Library (DLL) and should be used with other .NET components. Interoperability with other component interfaces such as Component Object Model (COM) is possible respecting .NET principles and it will depend exclusively on the user’s design decisions.
 
