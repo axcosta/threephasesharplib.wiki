@@ -15,7 +15,7 @@ The user of this library should be either a simulation modeller with .NET progra
 * Control simulation
 * Catching events from simulation
 * Validate simulation model through logging
-* Exceptions thrown during execution run-time
+* [Exceptions thrown during execution run-time](#Exceptions-thrown-during-execution-run-time)
 
 ### Build a simulation model
 
