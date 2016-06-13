@@ -8,7 +8,7 @@ The user of this library should be either a simulation modeller with .NET progra
 
 ### Contents
 
-* [Build a simulation model]()
+* [Build a simulation model](#Build-a-simulation-model)
 * Use of simulation class
 * Entities and Resources
 * B Events and C Activities
