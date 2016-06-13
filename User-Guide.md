@@ -8,13 +8,13 @@ The user of this library should be either a simulation modeller with .NET progra
 
 ### Contents
 
-* [Build a simulation model](#Build-a-simulation-model)
-* Use of simulation class
-* Entities and Resources
-* B Events and C Activities
-* Control simulation
-* Catching events from simulation
-* Validate simulation model through logging
+* [Build a simulation model](#build-a-simulation-model)
+* [Use of simulation class](#use-of-simulation-class)
+* [Entities and Resources](#entities-and-resources)
+* [B Events and C Activities](#b-events-and-c-activities)
+* [Control simulation](#control-simulation)
+* [Catching events from simulation](#catching-events-from-simulation)
+* [Validate simulation model through logging](#validate-simulation-model-through-logging)
 * [Exceptions thrown during execution run-time](#exceptions-thrown-during-execution-run-time)
 
 ### Build a simulation model
