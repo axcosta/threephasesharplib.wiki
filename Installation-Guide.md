@@ -1,4 +1,3 @@
-## Installation Guide
 ### System Minimum Requirements
 
 #### Hardware
