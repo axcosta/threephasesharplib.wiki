@@ -1,5 +1,3 @@
-## User Guide
-
 The library should be installed following the [Installation Guide](installation-guide).
 
 The library is a Dynamic Link Library (DLL) and should be used with other .NET components. Interoperability with other component interfaces such as Component Object Model (COM) is possible respecting .NET principles and it will depend exclusively on the user’s design decisions.
